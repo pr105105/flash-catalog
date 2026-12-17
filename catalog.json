@@ -1,0 +1,25 @@
+{
+  "models": [
+    {
+      "id": "vaada-plus",
+      "name": "ועדה פלוס",
+      "imeiPrefixes": [
+        "352381"
+      ],
+      "connectHelp": "כבה את המכשיר, החזק מקש # וחבר כבל USB במצב Download",
+      "versions": [
+        {
+          "id": "vaada-plus-w20_46_4",
+          "version": "W20.46.4",
+          "notes": "ועדה פלוס מתוקן (MOCOR_20A_MP)",
+          "recommended": true,
+          "file": "",
+          "url": "https://github.com/pr105105/flash-catalog/releases/download/firmware/vaada-plus.pac",
+          "sha256": "65666ea8f9b5384166b7fdd91cc2ecf36379e3c9bebb5a292dd3e0cbf6170ac2",
+          "size": 52576870,
+          "product": "UMS9117"
+        }
+      ]
+    }
+  ]
+}
